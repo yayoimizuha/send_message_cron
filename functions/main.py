@@ -57,4 +57,4 @@ def runner(event: scheduler_fn.ScheduledEvent):
 #     asyncio.set_event_loop(loop)
 # loop.run_until_complete(run(event.schedule_time))
 
-# run(datetime(year=2025, month=2, day=17, hour=0, minute=17,tzinfo=JST))
+run(datetime(year=2025, month=2, day=17, hour=0, minute=17,tzinfo=JST))
